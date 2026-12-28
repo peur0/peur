@@ -1,72 +1,59 @@
-# Hey, I'm Peur 👋
-
-### Backend Developer in Progress | Python | APIs | AI Automation
-
-I'm passionate about technology and building software that solves real-world problems.
-
-My focus is backend development with Python, building APIs, automating workflows, working with databases, and exploring practical AI integrations.
-
-I enjoy turning ideas into functional applications, learning through hands-on projects, and improving my skills in software engineering every day.
-
-My goal is to build reliable, scalable solutions and contribute to international software projects.
-
+<div align="center">
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=PEUR&fontSize=55&fontAlignY=35&desc=Java%20Developer%20%C2%B7%20AI%20Engineer%20%C2%B7%20AWS&descAlignY=57" width="100%" alt="PEUR, Java Developer, AI Engineer, AWS" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=Pleno+Level+Java+Developer+on+AWS;AI+Engineer+with+Python;Building+software+powered+by+AI" alt="Pleno Level Java Developer on AWS. AI Engineer with Python. Building software powered by AI." />
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge)](https://linkedin.com/in/https://www.linkedin.com/in/peur/)
+ 
+</div>
+ 
+## 🚀 About me
+ 
+I'm a **pleno level Java developer** on **AWS** and an **AI engineer** working with **Python** and **AI**. Java and AWS power the back-end, Python drives the AI.
+ 
+```java
+public class Me implements Developer {
+    String role     = "Pleno Level Java Developer";
+    String[] stack  = {"Java", "Python", "AWS", "AI"};
+    String edge     = "AI Engineering with Python";
+    String lookingFor = "A team where I can ship and grow";
+}
+```
+ 
+## 💡 What I bring
+ 
+- ☕ **Java back-end:** code that is readable and easy to maintain
+- 🐍 **Python:** my language for AI engineering
+- ☁️ **AWS:** thinking about deployment and operation, not only code
+- 🤖 **AI engineering:** building AI into products and using it to move faster
+- 🧠 **Ownership:** I want to understand the problem before writing the solution
+ 
+## 🛠️ Languages & tools
+ 
+<div align="center">
+ 
+<img src="https://skillicons.dev/icons?i=java,python,aws" alt="Java, Python, AWS" />
+ 
+![Claude](https://img.shields.io/badge/Claude-AI-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-AI-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Grok](https://img.shields.io/badge/Grok-AI-000000?style=for-the-badge)
+ 
+</div>
+ 
+## 🎯 What I'm looking for
+ 
+- Back-end or AI-focused **Java** roles
+- **Remote** opportunities or in-person
+- A team with good engineering practices and room to grow
+ 
 ---
-
-### 🚀 Tech Stack
-
-**Main Language**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Backend Development**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Tools & Workflow**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-### 🎯 What I'm Focused On
-
-- Building backend applications with Python.
-- Developing REST APIs with FastAPI.
-- Working with relational databases and SQL.
-- Automating repetitive tasks and business workflows.
-- Exploring AI integrations for practical applications.
-- Learning software testing, clean code, and application deployment.
-
----
-
-### 💻 Projects
-
-I'm building practical projects to strengthen my backend development skills and demonstrate what I can do.
-
-**Backend APIs** — Applications focused on data management, validation, authentication, and integrations.
-
-**Automation Tools** — Scripts and workflows designed to reduce repetitive tasks and improve efficiency.
-
-**AI-Powered Applications** — Experiments with AI integrations to solve practical problems.
-
-Check my repositories for current projects and progress.
-
----
-
-### 🌎 Let's Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/peur0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/peur)
-
----
-
-*Learning by building. Growing through challenges. Creating software that matters.*
+ 
+<div align="center">
+ 
+### Hiring? Let's build something great together.
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
+ 
+</div>
