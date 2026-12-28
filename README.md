@@ -23,11 +23,10 @@ public class Me implements Developer {
  
 ## 💡 What I bring
  
-- ☕ **Java back-end:** code that is readable and easy to maintain
-- 🐍 **Python:** my language for AI engineering
+- ☕ **Java back-end:** i use it to build code that is readable and easy to maintain
+- 🐍 **Python:** i use for building with ai
 - ☁️ **AWS:** thinking about deployment and operation, not only code
 - 🤖 **AI engineering:** building AI into products and using it to move faster
-- 🧠 **Ownership:** I want to understand the problem before writing the solution
  
 ## 🛠️ Languages & tools
  
@@ -52,7 +51,7 @@ public class Me implements Developer {
  
 <div align="center">
  
-### Hiring? Let's build something great together.
+### Hiring? Let's talk.
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
  
