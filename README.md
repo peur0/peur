@@ -17,7 +17,7 @@ public class Me implements Developer {
     String role     = "Pleno Level Java Developer";
     String[] stack  = {"Java", "Python", "AWS", "AI"};
     String edge     = "AI Engineering with Python";
-    String lookingFor = "A team where I can ship and grow";
+    String lookingFor = "In search of a job";
 }
 ```
  
