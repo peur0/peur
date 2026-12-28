@@ -46,7 +46,7 @@ public class Me implements Developer {
  
 - Back-end or AI-focused **Java** roles
 - **Remote** opportunities or in-person
-- A team with good engineering practices and room to grow
+
  
 ---
  
