@@ -10,7 +10,7 @@
  
 ## 🚀 About me
  
-I'm a **pleno level Java developer** on **AWS** and an **AI engineer** working with **Python** and **AI**. Java and AWS power the back-end, Python drives the AI.
+I'm **Software engineer** with pleno level. **Java and AWS power the back-end, Python drives the AI**.
  
 ```java
 public class Me implements Developer {
